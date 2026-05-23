@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<!-- Declaração do tipo de documento como HTML5 -->
+<html lang="pt-BR">
+<!-- Define o idioma da página como português do Brasil -->
+
+<head>
+    <!-- Cabeçalho do documento, contém metadados e links para recursos externos -->
+    <meta charset="UTF-8">
+    <!-- Define o conjunto de caracteres como UTF-8 para suportar caracteres especiais -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Configura a viewport para responsividade em dispositivos móveis -->
+    <title>Sabor de Minas</title>
+    <!-- Título da página exibido na aba do navegador -->
+
+    <!-- Links para folhas de estilo e fontes externas -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Ícones do Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Framework Bootstrap para estilização -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Fonte Inter do Google Fonts -->
+    <link href="./css/style.css" rel="stylesheet">
+    <!-- Folha de estilo personalizada -->
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <!-- Corpo do documento, estrutura principal da página -->
+    <!-- Classe `d-flex flex-column min-vh-100` faz com que o corpo ocupe toda a altura da viewport e organize os elementos em coluna -->
+
+    <div class="container-fluid flex-grow-1">
+        <!-- Container fluido que ocupa toda a largura e cresce para preencher o espaço disponível -->
+        <div class="row g-0">
+            <!-- Linha do layout sem espaçamento entre colunas (g-0) -->
+
+            <!-- Coluna do Perfil (lado esquerdo) -->
+            <div class="col-lg-3 col-md-4 profile-column">
+                <!-- Coluna que ocupa 3/12 em telas grandes (lg) e 4/12 em telas médias (md) -->
+                <div id="profile-section" class="text-center p-4 sticky-top">
+                    <!-- Seção de perfil, centralizada, com padding (p-4) e posicionamento sticky (fixo ao rolar) -->
+                    <!-- Conteúdo será carregado dinamicamente via JavaScript -->
+                </div>
+            </div>
+
+            <!-- Coluna Principal (centro) -->
+            <div class="col-lg-6 col-md-8 main-column">
+                <!-- Coluna que ocupa 6/12 em telas grandes (lg) e 8/12 em telas médias (md) -->
+                <div class="main-content p-4">
+                    <!-- Conteúdo principal com padding (p-4) -->
+                    <h1 class="text-center mb-4">Publicações</h1>
+                    <!-- Título centralizado com margem inferior (mb-4) -->
+                    <div id="publications-container" class="row g-4">
+                        <!-- Container para publicações, com espaçamento entre itens (g-4) -->
+                        <!-- Publicações serão carregadas dinamicamente via JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coluna de Login (lado direito) -->
+            <div class="col-lg-3 d-none d-lg-block login-column">
+                <!-- Coluna que ocupa 3/12 em telas grandes (lg) e está oculta em telas menores (d-none d-lg-block) -->
+                <div class="d-flex justify-content-center align-items-start p-4 sticky-top">
+                    <!-- Container flexível para alinhar o botão de login -->
+                    <button id="login-button" class="btn btn-primary w-100">Entrar</button>
+                    <!-- Botão de login que ocupa toda a largura (w-100) -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="footer mt-auto">
+        <!-- Rodapé que fica no final da página (mt-auto) -->
+        <div class="container-fluid">
+            <!-- Container fluido -->
+            <div class="row">
+                <!-- Linha do rodapé -->
+                <div class="col-12 text-center py-3 d-flex flex-wrap justify-content-center align-items-center">
+                    <!-- Coluna que ocupa toda a largura (col-12), com padding vertical (py-3) e alinhamento flexível -->
+                    <span class="me-3 mb-2 mb-md-0">Sabor de Minas</span>
+                    <!-- Texto do nome do site com margem direita (me-3) -->
+                    <div class="d-flex mx-2 mb-2 mb-md-0">
+                        <!-- Container flexível para ícones sociais -->
+                        <img src="./assets/icons/Instagram.svg" alt="Instagram" class="social-icon mx-2">
+                        <img src="./assets/icons/Twitter.svg" alt="Twitter" class="social-icon mx-2">
+                        <img src="./assets/icons/Whatsapp.svg" alt="Whatsapp" class="social-icon mx-2">
+                        <img src="./assets/icons/Globe.svg" alt="Website" class="social-icon mx-2">
+                        <!-- Ícones de redes sociais com margem horizontal (mx-2) -->
+                    </div>
+                    <span class="ms-md-3">Copyright-2024</span>
+                    <!-- Texto de copyright com margem esquerda em telas médias (ms-md-3) -->
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Login -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <!-- Modal (janela pop-up) para login, oculto por padrão (fade) -->
+        <div class="modal-dialog modal-dialog-centered">
+            <!-- Container do modal, centralizado na tela -->
+            <div class="modal-content">
+                <!-- Conteúdo do modal -->
+                <div class="modal-header bg-light">
+                    <!-- Cabeçalho do modal com fundo claro -->
+                    <h5 class="modal-title fw-bold" id="loginModalLabel">Login</h5>
+                    <!-- Título do modal em negrito -->
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <!-- Botão para fechar o modal -->
+                </div>
+                <div class="modal-body">
+                    <!-- Corpo do modal -->
+                    <form id="loginForm" class="needs-validation" novalidate>
+                        <!-- Formulário de login com validação -->
+                        <div class="mb-3">
+                            <!-- Grupo de campo de entrada -->
+                            <label for="email" class="form-label fw-medium">Email</label>
+                            <!-- Rótulo para o campo de email -->
+                            <input type="email" class="form-control py-2" id="email" required>
+                            <!-- Campo de entrada para email, obrigatório -->
+                            <div class="invalid-feedback">Por favor, insira um email válido</div>
+                            <!-- Mensagem de erro para validação -->
+                        </div>
+                        <div class="mb-3">
+                            <!-- Grupo de campo de entrada -->
+                            <label for="senha" class="form-label fw-medium">Senha</label>
+                            <!-- Rótulo para o campo de senha -->
+                            <input type="password" class="form-control py-2" id="senha" required>
+                            <!-- Campo de entrada para senha, obrigatório -->
+                            <div class="invalid-feedback">Por favor, insira sua senha</div>
+                            <!-- Mensagem de erro para validação -->
+                        </div>
+                        <div id="login-error" class="alert alert-danger d-none"></div>
+                        <!-- Área para mensagens de erro de login, oculta por padrão (d-none) -->
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <!-- Rodapé do modal -->
+                    <button type="button" class="btn btn-outline-secondary px-4"
+                        data-bs-dismiss="modal">Cancelar</button>
+                    <!-- Botão para cancelar/fechar o modal -->
+                    <button type="button" id="submit-login" class="btn btn-primary px-4">Entrar</button>
+                    <!-- Botão para submeter o formulário de login -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Comentários -->
+    <div class="modal fade" id="commentsModal" tabindex="-1" aria-hidden="true">
+        <!-- Modal para exibir e adicionar comentários -->
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <!-- Container do modal, grande (modal-lg) e centralizado -->
+            <div class="modal-content">
+                <!-- Conteúdo do modal -->
+                <div class="modal-header bg-light">
+                    <!-- Cabeçalho do modal com fundo claro -->
+                    <h5 class="modal-title fw-bold">Comentários</h5>
+                    <!-- Título do modal em negrito -->
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <!-- Botão para fechar o modal -->
+                </div>
+                <div class="modal-body">
+                    <!-- Corpo do modal -->
+                    <div id="publication-details" class="mb-4">
+                        <!-- Seção de detalhes da publicação -->
+                        <h4 id="publication-title" class="fw-bold"></h4>
+                        <!-- Título da publicação (preenchido dinamicamente) -->
+                        <p id="publication-location" class="text-muted d-flex align-items-center">
+                            <!-- Localização da publicação em texto cinza -->
+                            <i class="bi bi-geo-alt-fill me-2"></i>
+                            <!-- Ícone de localização -->
+                            <span></span>
+                            <!-- Texto da localização (preenchido dinamicamente) -->
+                        </p>
+                        <img id="publication-image" class="img-fluid rounded mb-3 w-100"
+                            style="max-height: 300px; object-fit: cover;" alt="Imagem da publicação">
+                        <!-- Imagem da publicação com estilos específicos -->
+                    </div>
+                    <hr>
+                    <!-- Linha horizontal para separar seções -->
+                    <div id="comments-container" class="mb-4" style="max-height: 40vh; overflow-y: auto;">
+                        <!-- Container para comentários com altura máxima e scroll vertical -->
+                        <!-- Comentários serão carregados dinamicamente via JavaScript -->
+                    </div>
+                    <div id="add-comment-section" class="mt-3">
+                        <!-- Seção para adicionar novos comentários -->
+                        <div class="mb-3">
+                            <!-- Grupo de campo de entrada -->
+                            <textarea class="form-control py-2" id="comment-text" rows="3"
+                                placeholder="Digite seu comentário..." required></textarea>
+                            <!-- Área de texto para digitar comentários -->
+                        </div>
+                        <div class="d-flex justify-content-end">
+                            <!-- Container flexível para alinhar o botão à direita -->
+                            <button id="submit-comment" class="btn btn-primary px-4" disabled>Comentar</button>
+                            <!-- Botão para enviar comentário, desabilitado por padrão -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Confirmação de Exclusão -->
+    <div class="modal fade" id="confirmDeleteModal" tabindex="-1" aria-hidden="true">
+        <!-- Modal para confirmar exclusão de comentários -->
+        <div class="modal-dialog modal-dialog-centered">
+            <!-- Container do modal, centralizado -->
+            <div class="modal-content">
+                <!-- Conteúdo do modal -->
+                <div class="modal-header bg-light">
+                    <!-- Cabeçalho do modal com fundo claro -->
+                    <h5 class="modal-title fw-bold">Confirmar Exclusão</h5>
+                    <!-- Título do modal em negrito -->
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <!-- Botão para fechar o modal -->
+                </div>
+                <div class="modal-body">
+                    <!-- Corpo do modal -->
+                    <p class="lead">Tem certeza que deseja excluir este comentário?</p>
+                    <!-- Mensagem de confirmação -->
+                </div>
+                <div class="modal-footer">
+                    <!-- Rodapé do modal -->
+                    <button type="button" class="btn btn-outline-secondary px-4" data-bs-dismiss="modal">Não</button>
+                    <!-- Botão para cancelar a exclusão -->
+                    <button type="button" id="confirm-delete" class="btn btn-danger px-4">Sim</button>
+                    <!-- Botão para confirmar a exclusão -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Biblioteca Bootstrap (inclui Popper.js) -->
+
+    <!-- Scripts personalizados -->
+    <script src="./js/globals.js"></script>
+    <!-- Variáveis e funções globais -->
+    <script src="./js/auth.js"></script>
+    <!-- Lógica de autenticação (login) -->
+    <script src="./js/comentarios.js"></script>
+    <!-- Lógica para manipulação de comentários -->
+    <script src="./js/perfil.js"></script>
+    <!-- Lógica para exibição do perfil -->
+    <script src="./js/publicacoes.js"></script>
+    <!-- Lógica para exibição de publicações -->
+    <script src="./js/index.js"></script>
+    <!-- Script principal que inicializa a aplicação -->
+</body>
+
+</html>

@@ -1,0 +1,7 @@
+"id_publicacao","foto","titulo_prato","local","cidade","empresa_id","createdAt","updatedAt"
+"1","lencois_maranhenses.jpg","Lençóis Maranhenses","Parque Nacional","Barreirinhas-MA","1","2023-02-22 09:15:55","2023-09-22 09:18:55"
+"2","chapada_diamantina.jpg","Chapada Diamantina","Vale do Pati","Palmeiras-BA","1","2023-02-22 09:10:55","2023-02-22 09:16:55"
+"3","cataratas_iguacu.jpg","Cataratas do Iguaçu","Parque Nacional Iguaçu","Foz do Iguaçu-PR","1","2023-05-22 09:13:55","2023-02-22 09:15:55"
+"4","pantanal.jpg","Pantanal Matogrossense","Região de Miranda","Miranda-MS","1","2023-07-10 11:20:00","2023-07-15 10:30:00"
+"5","fernando_noronha.jpg","Fernando de Noronha","Baía do Sancho","Fernando de Noronha-PE","1","2023-08-05 14:15:00","2023-08-10 16:45:00"
+"6","amazonia.jpg","Amazônia Brasileira","Encontro das Águas","Manaus-AM","1","2023-09-20 10:30:00","2023-09-25 11:20:00"

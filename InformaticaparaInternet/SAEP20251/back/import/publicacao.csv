@@ -1,0 +1,4 @@
+"id_publicacao","foto","titulo_prato","local","cidade","empresa_id","createdAt","updatedAt"
+"1","paodequeijo.png","Pão de Queijo","cozinha","Uberaba-MG","1","2023-02-22 09:15:55","2023-09-22 09:18:55"
+"2","feijaotropeiro.png","Feijão Tropeiro","restaurtante","Belo Horizonte-MG","1","2023-02-22 09:10:55","2023-02-22 09:16:55"
+"3","queijo.png","Queijo","cantina","Formiga-MG","1","2023-05-22 09:13:55","2023-02-22 09:15:55"

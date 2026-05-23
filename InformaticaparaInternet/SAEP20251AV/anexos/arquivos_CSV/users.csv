@@ -1,0 +1,7 @@
+"id","nome","email","nickname","senha","foto","createdAt","updatedAt"
+"1","Lennon","lennon@email.com","lennon_fotografo","Lenç0is@2023","lennon.jpeg","2023-06-22 09:13:55","2023-06-22 09:14:55"
+"2","Lennin","lennin@email.com","lennin_viajante","Chapada#456","lennin.jpeg","2023-02-22 09:13:55","2023-02-22 09:13:58"
+"3","Chester","chester@email.com","chester_natureza","Iguaçu$789","chester.jpeg","2023-08-22 09:13:55","2023-08-22 09:15:55"
+"4","Amy","amy@email.com","amy_exploradora","Noronh@2023","amy.jpeg","2023-09-15 10:20:00","2023-09-20 11:30:00"
+"5","Cristiano","cristiano@email.com","cristiano_aventureiro","Pantanal!123","cristiano.jpeg","2023-10-01 08:45:00","2023-10-05 09:15:00"
+"6","Fernanda","fernanda@email.com","fe_landscapes","Amazônia@2023","fernanda.jpeg","2023-11-10 14:30:00","2023-11-15 16:20:00"
